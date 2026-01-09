@@ -40,7 +40,7 @@ export default function HeroSection() {
                     BTech Student | Open to Opportunities
                 </motion.div>
 
-                <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight">
+                <h1 className="text-3xl sm:text-5xl md:text-7xl font-extrabold tracking-tight">
                     <motion.span
                         className="text-gradient inline-block"
                         initial={{ opacity: 0, y: 20 }}

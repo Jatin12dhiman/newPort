@@ -52,7 +52,7 @@ export default function Footer() {
 
                     {/* Copyright */}
                     <p className="text-sm text-muted-foreground flex items-center gap-1">
-                        © 2024 Made with <Heart className="h-4 w-4 text-pink-500 fill-pink-500" /> All rights reserved.
+                        © 2026 Made with <Heart className="h-4 w-4 text-pink-500 fill-pink-500" /> All rights reserved.
                     </p>
                 </div>
             </div>
