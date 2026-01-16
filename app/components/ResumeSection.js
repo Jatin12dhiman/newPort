@@ -62,10 +62,6 @@ export default function ResumeSection() {
 
                                     <div className="space-y-3">
                                         <div className="flex items-center gap-3 text-sm text-muted-foreground">
-                                            <div className="w-2 h-2 rounded-full bg-primary" />
-                                            <span>5+ Years of Experience</span>
-                                        </div>
-                                        <div className="flex items-center gap-3 text-sm text-muted-foreground">
                                             <div className="w-2 h-2 rounded-full bg-pink-500" />
                                             <span>Full Stack Development</span>
                                         </div>
